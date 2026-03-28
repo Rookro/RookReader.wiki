@@ -2,8 +2,8 @@
 
 ### Where is my data (database and settings) saved?
 RookReader stores its application data (including the SQLite database for bookshelves and settings) in your operating system's standard application data directory:
-- **Windows**: `C:\Users\<YourUser>\AppData\Roaming\com.rookro.rookreader.app`
-- **Linux**: `~/.local/share/com.rookro.rookreader.app` (or `$XDG_DATA_HOME/com.rookro.rookreader.app`)
+- **Windows**: `C:\Users\<YourUser>\AppData\Roaming\io.github.rookro.rookreader`
+- **Linux**: `~/.local/share/io.github.rookro.rookreader` (or `$XDG_DATA_HOME/io.github.rookro.rookreader`)
 
 ### The EPUB novel reading feature is not displaying correctly.
 The EPUB support is currently an **experimental feature**. Complex formatting, custom CSS, or certain text alignments might not render perfectly yet. We are actively working on improving the EPUB parser and rendering engine.
@@ -28,5 +28,5 @@ Alternatively, we recommend trying a distribution-specific package (such as `.de
 You can view the application logs to diagnose issues.
 - In Development mode, logs are printed to the terminal console.
 - In Production, critical errors and logs are written to a log file. You can find the `logs` directory in the following locations depending on your OS:
-  - **Windows**: `C:\Users\<YourUser>\AppData\Local\com.rookro.rookreader.app\logs`
-  - **Linux**: `~/.local/share/com.rookro.rookreader.app/logs` (or `$XDG_DATA_HOME/com.rookro.rookreader.app/logs`)
+  - **Windows**: `C:\Users\<YourUser>\AppData\Local\io.github.rookro.rookreader\logs`
+  - **Linux**: `~/.local/share/io.github.rookro.rookreader/logs` (or `$XDG_DATA_HOME/io.github.rookro.rookreader/logs`)
